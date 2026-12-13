@@ -3,7 +3,7 @@
 # Hi, I'm Pratham Jadhav 👋
 
 ### B.Tech CSE Student | Software Development | AI/ML
-[![Live Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0071E3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://runcprath.lovabe.app)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-runcprath.lovable.app-0071E3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://runcprath.lovable.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Prath251-181717?style=for-the-badge&logo=github)](https://github.com/Prath251)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/pratham-jadhav-b0558a285)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratham10109@gmail.com)
