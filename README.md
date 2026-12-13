@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Pratham Jadhav 👋
+Hi, **I'm Pratham Jadhav** 
 
 ### B.Tech CSE Student | Software Development | AI/ML
 [![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-runcprath.lovable.app-0071E3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://runcprath.lovable.app)
@@ -16,19 +16,17 @@
 
 ---
 
-## 🧑‍💻 `$ whoami`
 
 I'm a final-year **B.Tech Computer Science and Engineering** student at **REVA University**, interested in building practical software applications and exploring AI/ML.
 
-- 🎓 B.Tech CSE (CSIT), REVA University
-- 📅 Expected graduation: **July 2027**
-- 📊 CGPA: **8.2/10**
-- 💡 Interested in **Software Development, AI/ML, and problem-solving**
-- 🌱 Currently strengthening my skills in Java, Python, SQL, and web technologies
+- B.Tech CSE (CSIT), REVA University
+- Expected graduation: **July 2027**
+- CGPA: **8.2/10**
+- Interested in **Software Development, AI/ML, and problem-solving**
+- Currently strengthening my skills in Java, Python, SQL, and web technologies
 
 ---
-
-## 🛠️ Tech Stack
+ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,git,github,vscode,eclipse" alt="Tech stack icons" />
@@ -41,31 +39,33 @@ I'm a final-year **B.Tech Computer Science and Engineering** student at **REVA U
 
 ---
 
-## 🚀 Featured Projects
+ Featured Projects
 
-### 🎬 Movie Ticket Reservation System
-`Java` `Spring Boot` `MySQL`
-
-- Developed a web-based movie ticket reservation system.
-- Implemented movie selection, seat selection, booking, cancellation, and booking history.
-- Built an end-to-end booking workflow with MySQL for reservation data management.
-
-### 👁️ AI-Based Proctoring & Examination Tool
+ AI-Based Proctoring & Examination Tool
 `Python` `OpenCV` `React` `Node.js`
 
 - Worked on gaze tracking and suspicious-behaviour detection for automated examination monitoring.
 - Developed violation logging and session-auditing functionality for post-examination analysis.
 
-### 📄 AI Resume Analyzer
+ AI Resume Analyzer
 `Python` `NLP` `TF-IDF`
 
 - Developed a resume analysis tool that parses resumes and extracts relevant skills using NLP techniques.
 - Implemented TF-IDF-based matching to calculate a job-match score against job descriptions.
 - Used Git for project version control.
 
+
+ Movie Ticket Reservation System
+`Java` `Spring Boot` `MySQL`
+
+- Developed a web-based movie ticket reservation system.
+- Implemented movie selection, seat selection, booking, cancellation, and booking history.
+- Built an end-to-end booking workflow with MySQL for reservation data management.
+
+
 ---
 
-## 🏆 Achievements & Leadership
+ **Achievements & Leadership**
 
 - Participated in **2 hackathons**, including Smart India Hackathon (SIH).
 - AI-Based Proctoring project reached the **quarterfinals**.
@@ -73,7 +73,7 @@ I'm a final-year **B.Tech Computer Science and Engineering** student at **REVA U
 
 ---
 
-## 📜 Certifications
+** Certifications**
 
 - Real-World Engineering Management Specialization, Coursera (AWS/AWIT sponsorship), 2026
 - Cyber Security: Digital Forensics, Macquarie University (Coursera), 2026
@@ -82,7 +82,7 @@ I'm a final-year **B.Tech Computer Science and Engineering** student at **REVA U
 
 ---
 
-## 📊 GitHub Snapshot
+** GitHub Snapshot**
 
 <div align="center">
 
@@ -95,7 +95,7 @@ I'm a final-year **B.Tech Computer Science and Engineering** student at **REVA U
 
 ---
 
-## 🤝 Let's Connect
+** Let's Connect**
 
 I'm interested in connecting with people working on software development, AI/ML, and practical technology projects.
 
