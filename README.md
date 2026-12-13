@@ -1,19 +1,18 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # Hi, I'm Pratham Jadhav 👋
 
 ### B.Tech CSE Student | Software Development | AI/ML
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0071E3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://runcprath.lovabe.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Prath251-181717?style=for-the-badge&logo=github)](https://github.com/Prath251)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/pratham-jadhav-b0558a285)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratham10109@gmail.com)
 
-
-
-\
-
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00E676&center=true&vCenter=true&width=650&lines=Building+useful+software;Exploring+AI%2FML+and+NLP;Learning+by+building+projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=00E676\&center=true\&vCenter=true\&width=650\&lines=Building+useful+software;Exploring+AI%2FML+and+NLP;Learning+by+building+projects)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00E676&center=true&vCenter=true&width=650&lines=Building+useful+software;Exploring+AI%2FML+and+NLP;Learning+by+building+projects" alt="Typing SVG" />
 
 📍 Bengaluru, India
 
-\</div>
+</div>
 
 ---
 
@@ -31,13 +30,13 @@ I'm a final-year **B.Tech Computer Science and Engineering** student at **REVA U
 
 ## 🛠️ Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,mysql,html,css,git,github,vscode,eclipse](https://skillicons.dev/icons?i=java,python,mysql,html,css,git,github,vscode,eclipse)" alt="Tech stack icons" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,git,github,vscode,eclipse" alt="Tech stack icons" />
+</p>
 
-**Languages:** Java · Python · SQL
-**Web:** HTML · CSS
-**Database:** MySQL
+**Languages:** Java · Python · SQL  
+**Web:** HTML · CSS  
+**Database:** MySQL  
 **Tools:** Git · VS Code · Eclipse · Jupyter Notebook
 
 ---
@@ -45,7 +44,6 @@ I'm a final-year **B.Tech Computer Science and Engineering** student at **REVA U
 ## 🚀 Featured Projects
 
 ### 🎬 Movie Ticket Reservation System
-
 `Java` `Spring Boot` `MySQL`
 
 - Developed a web-based movie ticket reservation system.
@@ -53,14 +51,12 @@ I'm a final-year **B.Tech Computer Science and Engineering** student at **REVA U
 - Built an end-to-end booking workflow with MySQL for reservation data management.
 
 ### 👁️ AI-Based Proctoring & Examination Tool
-
 `Python` `OpenCV` `React` `Node.js`
 
 - Worked on gaze tracking and suspicious-behaviour detection for automated examination monitoring.
 - Developed violation logging and session-auditing functionality for post-examination analysis.
 
 ### 📄 AI Resume Analyzer
-
 `Python` `NLP` `TF-IDF`
 
 - Developed a resume analysis tool that parses resumes and extracts relevant skills using NLP techniques.
@@ -88,13 +84,14 @@ I'm a final-year **B.Tech Computer Science and Engineering** student at **REVA U
 
 ## 📊 GitHub Snapshot
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Prath251&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Prath251\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Prath251&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Prath251\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Prath251&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prath251&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 
-\<img src="[https://streak-stats.demolab.com?user=Prath251&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=Prath251\&theme=github-dark-blue\&hide_border=true)" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Prath251&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
-\</div>
+</div>
 
 ---
 
@@ -103,12 +100,11 @@ I'm a final-year **B.Tech Computer Science and Engineering** student at **REVA U
 I'm interested in connecting with people working on software development, AI/ML, and practical technology projects.
 
 - **LinkedIn:** [pratham-jadhav](https://linkedin.com/in/pratham-jadhav-b0558a285)
-- **Email:** [pratham10109@gmail.com](mailto\:pratham10109@gmail.com)
+- **Email:** [pratham10109@gmail.com](mailto:pratham10109@gmail.com)
 - **GitHub:** [@Prath251](https://github.com/Prath251)
-- **Live Portfolio:** [runcprath.lovabe.app](https://runcprath.lovabe.app)
 
-\<div align="center">
+<div align="center">
 
 *“Build, learn, improve, repeat.”*
 
-\</div>
+</div>
